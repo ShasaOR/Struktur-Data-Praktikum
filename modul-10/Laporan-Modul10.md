@@ -778,7 +778,7 @@ Urutan insert di `main.cpp` mengikuti contoh di modul (1, 2, 6, 4, 5, 3, 6, 7). 
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](output-1.png)
+![Screenshot Output Unguided 2_1](output%201.png)
 
 Hasilnya, angka 1 sampai 7 tampil berurutan dari kecil ke besar. Angka 6 yang dimasukkan dua kali hanya muncul satu kali, artinya pengecekan data kembar di `insertNode` berjalan. `findNode(5)` menemukan node-nya, sedangkan `findNode(10)` mengembalikan `Nil` sehingga yang tampil pesan tidak ditemukan.
 
@@ -935,7 +935,7 @@ Data yang di-insert sama dengan soal sebelumnya. Setelah itu tree dicetak secara
 ### Output Unguided 2 :
 
 ##### Output 2
-![Screenshot Output Unguided 2_1](output-2.png)
+![Screenshot Output Unguided 2_1](output%202.png)
 
 Hasilnya sama dengan contoh di modul: kedalaman 5, jumlah node 7, dan total 28. Angka 28 didapat dari 1 + 2 + 3 + 4 + 5 + 6 + 7. Kedalaman 5 muncul karena data masuk dengan urutan yang cenderung naik, sehingga tree-nya agak miring ke kanan dan jalur terpanjangnya melewati lima node, yaitu 1, 2, 6, 4, lalu 3 atau 5.
 
@@ -1076,7 +1076,7 @@ Supaya bentuk tree-nya sama dengan Gambar 10-18, urutan insert-nya diatur: 6 dul
 ### Output Unguided 3 :
 
 ##### Output 3
-![Screenshot Output Unguided 3_1](output-3.png)
+![Screenshot Output Unguided 3_1](output%203.png)
 
 Hasil pre-order adalah 6 - 4 - 2 - 1 - 3 - 5 - 7 dan post-order adalah 1 - 3 - 2 - 5 - 4 - 7 - 6. Kalau dicek manual dengan gambar, pre-order dimulai dari root 6, lalu masuk subtree kiri (4, kemudian 2 dengan anaknya 1 dan 3, lalu 5), baru ke kanan yaitu 7. Sebaliknya post-order menyelesaikan 1 dan 3 dulu, naik ke 2, lalu 5, kemudian 4, disusul 7, dan root 6 jadi yang terakhir. Hasil inorder-nya tetap 1 sampai 7 berurutan, yang menandakan tree-nya memang sudah memenuhi aturan BST.
 

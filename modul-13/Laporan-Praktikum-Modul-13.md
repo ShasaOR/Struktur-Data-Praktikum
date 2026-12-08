@@ -1640,10 +1640,10 @@ int main()
 ### Output Unguided 1 :
 
 ##### Output 1
-![Output 1 Unguided 1](../../assets/output-1-unguided-1.webp)
+![Output 1 Unguided 1](assets/output-1-unguided-1.webp)
 
 ##### Output 2
-![Output 2 Unguided 1](../../assets/output-2-unguided-1.webp)
+![Output 2 Unguided 1](assets/output-2-unguided-1.webp)
 
 
 Header saya ikuti dari modul dengan tiga penyesuaian supaya bisa dikompilasi di C++: tipe boolean saya ganti menjadi bool, tipe list pada printInfo dan nbList saya ganti menjadi listinduk, dan info pada elemen induk saya tulis sebagai infotypeinduk. Induk dan anak sama-sama berupa doubly linked list dengan pointer first dan last. Karena list anak dimiliki oleh induk, fungsi untuk anak menerima P->lanak dari induk yang sudah dicari dengan findElm. Fungsi delete induk (delFirst, delLast, delAfter) mengosongkan list anak lebih dulu, sesuai modul yang menyebut anak ikut dihapus. Fungsi delP mencari elemen berdasarkan info lalu memakai salah satu dari ketiganya. printInfo mencetak tiap induk beserta anak-anaknya. main memanggil semua fungsi di header dan dibagi menjadi beberapa bagian: insert induk, insert anak, hitung dan cetak, pencarian, delete anak, delete induk, dan delAll.
@@ -1978,10 +1978,10 @@ int main()
 ### Output Unguided 2 :
 
 ##### Output 1
-![Output 1 Unguided 2](../../assets/output-1-unguided-2.webp)
+![Output 1 Unguided 2](assets/output-1-unguided-2.webp)
 
 ##### Output 2
-![Output 2 Unguided 2](../../assets/output-2-unguided-2.png)
+![Output 2 Unguided 2](assets/output-2-unguided-2.png)
 
 
 List yang saya buat adalah circular singly linked list: tiap node hanya punya next, dan next node terakhir menunjuk ke First. Nama fungsi pertama saya tulis createList (huruf c kecil) karena main dari modul memanggilnya dengan nama itu. Untuk menemukan node terakhir, fungsi insert dan delete berjalan dari First sampai bertemu node yang next-nya adalah First. Kasus list kosong dan list satu node saya tangani terpisah. Fungsi findElm dan printInfo memakai perulangan do-while yang berhenti saat pointer kembali ke First. main berisi kode dari modul (createData serta insert first, last, dan after), lalu saya tambah pengujian findElm, deleteFirst, deleteLast, deleteAfter, dan penghapusan semua data supaya seluruh fungsi tampil di output.

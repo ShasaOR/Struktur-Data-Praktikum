@@ -1,5 +1,5 @@
 # <h1 align="center">Laporan Praktikum Modul 13 - Multi Linked List</h1>
-<p align="center">(isi nama lengkap) - (isi NIM)</p>
+<p align="center">Shasa Olivia Rose - 109082500207</p>
 
 ## Dasar Teori
 Linked list adalah kumpulan elemen data bertipe sama yang saling terhubung lewat pointer, yaitu alamat elemen lain di memori [2]. Berbeda dari array yang ukurannya tetap, linked list mengalokasikan memori secara dinamis saat program berjalan, sehingga lebih fleksibel untuk menambah, mencari, dan menghapus data [1]. Pada modul ini saya memakai dua bentuk lanjutan dari linked list, yaitu multi linked list dan circular linked list. Keduanya saya kerjakan sebagai Abstract Data Type (ADT): deklarasi ditaruh di file header (.h), isi fungsi di file .cpp, dan pemanggilannya di file main.
